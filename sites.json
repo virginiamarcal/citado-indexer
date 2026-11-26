@@ -40,5 +40,11 @@
     "sitemap": "https://blindia.com.br/sitemap.xml",
     "indexnowKey": "d45eb741430cc88369a636c50ee8c454",
     "bingSiteUrl": "https://blindia.com.br"
+  },
+  {
+    "host": "invitamedicina.com",
+    "sitemap": "https://invitamedicina.com/sitemap-index.xml",
+    "indexnowKey": "a63c88652702c4e1ba587046f67a0919",
+    "bingSiteUrl": "https://invitamedicina.com"
   }
 ]
