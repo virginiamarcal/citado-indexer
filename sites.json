@@ -64,5 +64,11 @@
     "sitemap": "https://casa8arquitetura.com.br/sitemap.xml",
     "indexnowKey": "904e32bb1b2b2e74cef8bf46eeebe443",
     "bingSiteUrl": "https://casa8arquitetura.com.br"
+  },
+  {
+    "host": "clinicavarenza.com",
+    "sitemap": "https://clinicavarenza.com/sitemap.xml",
+    "indexnowKey": "0a1333c15e49808ee5d2d5dc6b9dbe82",
+    "bingSiteUrl": "https://clinicavarenza.com"
   }
 ]
